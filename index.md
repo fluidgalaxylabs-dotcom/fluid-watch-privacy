@@ -1,6 +1,6 @@
 # Gizlilik Politikası / Privacy Policy
 
-Son güncelleme / Last updated: 13 November 2026
+Son güncelleme / Last updated: 1 December 2026
 
 ## Türkçe
 
@@ -23,6 +23,11 @@ Uygulama her ön plan açılışında sürüm politikasını GitHub üzerinden k
 eder. GitHub bu bağlantıya ilişkin bilgileri kendi gizlilik politikasına göre
 işleyebilir. İncelenen uygulama bağımlılıklarında reklam ağı veya analiz SDK'sı
 bulunmamaktadır.
+
+Değişiklikleri daha doğru algılamak için uygulama, izlenen sayfalarda bilinen
+reklam sunucularına giden istekleri varsayılan olarak engeller. Bu özellik
+ayarlardan kapatılabilir; bu sırada hiçbir veri bize veya üçüncü bir tarafa
+gönderilmez.
 
 ### Saklama ve silme
 
@@ -62,6 +67,10 @@ On each foreground launch, the app checks its version policy via GitHub.
 GitHub may process information about that connection under its own privacy
 policy. The reviewed app dependencies do not include an advertising network
 or analytics SDK.
+
+To detect changes more reliably, the app blocks requests to known ad servers
+on monitored pages by default. You can turn this off in settings; no data is
+sent to us or any third party in the process.
 
 ### Storage and deletion
 
