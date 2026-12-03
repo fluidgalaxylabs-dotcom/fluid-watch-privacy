@@ -1,6 +1,6 @@
 # Gizlilik Politikası / Privacy Policy
 
-Son güncelleme / Last updated: 1 December 2026
+Son güncelleme / Last updated: 3 December 2026
 
 ## Türkçe
 
@@ -21,8 +21,30 @@ Google'a da bağlantı kurulur.
 
 Uygulama her ön plan açılışında sürüm politikasını GitHub üzerinden kontrol
 eder. GitHub bu bağlantıya ilişkin bilgileri kendi gizlilik politikasına göre
-işleyebilir. İncelenen uygulama bağımlılıklarında reklam ağı veya analiz SDK'sı
-bulunmamaktadır.
+işleyebilir. Uygulamada analiz SDK'sı bulunmamaktadır.
+
+### Reklamlar
+
+Uygulama, ana ekranda bir banner reklam ve ek site hakkı açmak için isteğe
+bağlı ödüllü reklamlar göstermek üzere Google AdMob (Google Mobile Ads SDK)
+kullanır. Google; reklam kimliği (Advertising ID), IP adresi, cihaz ve
+uygulama bilgileri ile reklam etkileşimleri gibi verileri reklam sunmak,
+ölçmek, kişiselleştirmek ve dolandırıcılığı önlemek için toplayıp işleyebilir.
+Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılardan
+kişiselleştirilmiş reklamlar için Google'ın onay ekranı (UMP) aracılığıyla
+izin istenir; bu tercih uygulamanın Ayarlar > Hakkında bölümündeki "Reklam
+gizlilik ayarları" ile değiştirilebilir. Reklam kimliğini Android ayarlarından
+sıfırlayabilir veya silebilirsiniz. Google'ın verileri nasıl kullandığı:
+https://policies.google.com/technologies/partner-sites
+
+Kazandığınız ek site hakkı sayısı yalnızca cihazınızda saklanır.
+
+### Uygulama içi satın alma
+
+Reklamları kaldıran ve site sınırını açan tek seferlik satın alma Google Play
+üzerinden yapılır. Ödeme bilgilerinizi biz görmeyiz; Google Play bunları kendi
+gizlilik politikasına göre işler. Uygulama yalnızca satın almanın yapılıp
+yapılmadığını Google Play'den sorgular ve bu bilgiyi cihazınızda saklar.
 
 Değişiklikleri daha doğru algılamak için uygulama, izlenen sayfalarda bilinen
 reklam sunucularına giden istekleri varsayılan olarak engeller. Bu özellik
@@ -40,7 +62,9 @@ etkilenmez.
 
 ### İzinler
 
-İnternet erişimi sayfaları ve sürüm politikasını kontrol etmek için kullanılır.
+İnternet erişimi sayfaları ve sürüm politikasını kontrol etmek ve reklamları
+yüklemek için kullanılır. Reklam kimliği izni (AD_ID), Google Mobile Ads SDK
+tarafından reklamlar için eklenir.
 Bildirim izni, değişiklikler hakkında bildirim göstermek için istenir.
 
 ### İletişim
@@ -65,8 +89,29 @@ Google.
 
 On each foreground launch, the app checks its version policy via GitHub.
 GitHub may process information about that connection under its own privacy
-policy. The reviewed app dependencies do not include an advertising network
-or analytics SDK.
+policy. The app does not include an analytics SDK.
+
+### Advertising
+
+The app uses Google AdMob (Google Mobile Ads SDK) to show a banner ad on the
+home screen and optional rewarded ads that unlock extra site slots. Google may
+collect and process data such as the advertising ID, IP address, device and
+app information, and ad interactions to serve, measure and personalize ads
+and to prevent fraud. Users in the European Economic Area, the UK and
+Switzerland are asked for consent to personalized ads through Google's consent
+form (UMP); this choice can be changed under "Ad privacy settings" in the
+app's Settings > About section. You can reset or delete your advertising ID in
+Android settings. How Google uses data:
+https://policies.google.com/technologies/partner-sites
+
+The number of extra site slots you have earned is stored only on your device.
+
+### In-app purchase
+
+The one-time purchase that removes ads and lifts the site limit is handled by
+Google Play. We never see your payment details; Google Play processes them
+under its own privacy policy. The app only asks Google Play whether the
+purchase was made and stores that on your device.
 
 To detect changes more reliably, the app blocks requests to known ad servers
 on monitored pages by default. You can turn this off in settings; no data is
@@ -82,7 +127,9 @@ visited is unaffected.
 
 ### Permissions
 
-Internet access is used to check pages and the version policy. Notification
+Internet access is used to check pages and the version policy and to load
+ads. The advertising ID permission (AD_ID) is added by the Google Mobile Ads
+SDK for ads. Notification
 permission is requested to display alerts about changes.
 
 ### Contact
