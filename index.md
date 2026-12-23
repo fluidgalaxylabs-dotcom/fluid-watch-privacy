@@ -1,6 +1,6 @@
 # Gizlilik Politikası / Privacy Policy
 
-Son güncelleme / Last updated: 3 December 2026
+Son güncelleme / Last updated: 23 December 2026
 
 ## Türkçe
 
@@ -42,6 +42,11 @@ gönderilmez. IP adresiniz saklanmaz; yalnızca kötüye kullanımı sınırlama
 istek anında geçici olarak işlenir. Bu veriler sizi kimlik olarak belirlemez,
 reklam veya profilleme için kullanılmaz ve üçüncü taraflarla paylaşılmaz.
 Kayıtlar 24 ay sonra otomatik olarak silinir.
+
+Bu sinyali Ayarlar > Hakkında bölümündeki "Anonim kullanım istatistiği"
+anahtarıyla istediğiniz zaman kapatabilirsiniz; kapattığınızda kurulum kimliği
+telefonunuzdan silinir. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de
+bu özellik kapalı gelir ve yalnızca siz açarsanız çalışır (1.1.5 ve sonrası).
 
 ### Reklamlar
 
@@ -86,6 +91,39 @@ etkilenmez.
 yüklemek ve anonim kurulum sinyalini göndermek için kullanılır. Reklam kimliği izni (AD_ID), Google Mobile Ads SDK
 tarafından reklamlar için eklenir.
 Bildirim izni, değişiklikler hakkında bildirim göstermek için istenir.
+Pil optimizasyonu istisnası (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS), sizin
+planladığınız kontrollerin telefon boştayken de zamanında yapılabilmesi için
+istenir; isteğe bağlıdır ve veri toplamaz.
+
+### İzlediğiniz sitelerin içeriği
+
+Seçtiğiniz alanın metni ve görüntüsü yalnızca sizin cihazınızda, kişisel
+karşılaştırma amacıyla tutulur; bize gönderilmez ve yayımlanmaz. İzlediğiniz
+sitelerin kullanım koşullarına ve telif haklarına uymak sizin
+sorumluluğunuzdadır.
+
+### Çocuklar
+
+Uygulama çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri
+toplamaz.
+
+### Hukuki dayanak ve haklarınız
+
+Veri sorumlusu, uygulamanın geliştiricisi Fluid Galaxy Labs'tır. Uygulamanın
+istediğiniz işlevleri ve satın alma, sizinle olan sözleşmenin ifasına dayanır.
+Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de kişiselleştirilmiş
+reklamlar ve kullanım istatistiği rızanıza bağlıdır. Diğer ülkelerde reklamlar
+ve kullanım istatistiği, uygulamayı ücretsiz sunmaya ve geliştirmeye yönelik
+meşru menfaatimize dayanır. Google ve Cloudflare verileri yurt dışındaki
+sunucularda işleyebilir.
+
+KVKK'nın 11. maddesi, GDPR veya yaşadığınız yerin yasaları kapsamında
+verilerinize erişme, düzeltme, silme, işlemeye itiraz etme ve rızanızı geri
+alma haklarına sahipsiniz. Bunun için aşağıdaki adrese yazabilirsiniz. Ayrıca
+Kişisel Verileri Koruma Kurumu'na veya ülkenizdeki denetim makamına şikâyette
+bulunabilirsiniz. Verilerinizi para karşılığı satmıyoruz; ABD'nin bazı
+eyaletlerinde reklam amaçlı paylaşımı "Reklam gizlilik ayarları" ile
+reddedebilirsiniz.
 
 ### İletişim
 
@@ -131,6 +169,11 @@ request time to limit abuse. This data does not identify you, is not used for
 advertising or profiling, and is not shared with third parties. Records are
 deleted automatically after 24 months.
 
+You can turn this signal off at any time with the "Anonymous usage statistics"
+switch in Settings > About; the install ID is then erased from your phone. In
+the European Economic Area, the UK and Switzerland it is off by default and
+only works if you turn it on (version 1.1.5 and later).
+
 ### Advertising
 
 The app uses Google AdMob (Google Mobile Ads SDK) to show a banner ad on the
@@ -170,7 +213,38 @@ visited is unaffected.
 Internet access is used to check pages and the version policy, to load ads
 and to send the anonymous install signal. The advertising ID permission (AD_ID) is added by the Google Mobile Ads
 SDK for ads. Notification
-permission is requested to display alerts about changes.
+permission is requested to display alerts about changes. The battery
+optimization exemption (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS) is requested so
+that the checks you schedule can run on time while the phone is idle; it is
+optional and collects no data.
+
+### Content of the sites you monitor
+
+Text and images of the area you select are kept only on your device for your
+personal comparison; they are not sent to us or published. You are responsible
+for respecting the terms of use and copyright of the sites you monitor.
+
+### Children
+
+The app is not directed at children and does not knowingly collect personal
+data from children.
+
+### Legal bases and your rights
+
+The data controller is the app's developer, Fluid Galaxy Labs. The features you
+request and the purchase are based on performing our contract with you. In the
+European Economic Area, the UK and Switzerland, personalized ads and usage
+statistics depend on your consent. In other countries, ads and usage statistics
+are based on our legitimate interest in offering the app for free and improving
+it. Google
+and Cloudflare may process data on servers in other countries.
+
+Under the GDPR, the Turkish KVKK (Article 11) or the laws where you live, you
+may have the right to access, correct or delete your data, to object to its
+processing and to withdraw consent. To do so, write to the address below. You
+can also complain to your local data protection authority. We do not sell your
+data for money; in some US states you can opt out of sharing for advertising
+under "Ad privacy settings".
 
 ### Contact
 
