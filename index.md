@@ -1,6 +1,6 @@
 # Gizlilik Politikası / Privacy Policy
 
-Son güncelleme / Last updated: 23 December 2026
+Son güncelleme / Last updated: 29 December 2026
 
 ## Türkçe
 
@@ -68,13 +68,40 @@ Kazandığınız ek site hakkı sayısı yalnızca cihazınızda saklanır.
 
 Reklamları kaldıran ve site sınırını açan tek seferlik satın alma Google Play
 üzerinden yapılır. Ödeme bilgilerinizi biz görmeyiz; Google Play bunları kendi
-gizlilik politikasına göre işler. Uygulama yalnızca satın almanın yapılıp
-yapılmadığını Google Play'den sorgular ve bu bilgiyi cihazınızda saklar.
+gizlilik politikasına göre işler. Uygulama satın almanın yapılıp yapılmadığını
+Google Play'den sorgular ve bu bilgiyi cihazınızda saklar.
 
 Değişiklikleri daha doğru algılamak için uygulama, izlenen sayfalarda bilinen
 reklam sunucularına giden istekleri varsayılan olarak engeller. Bu özellik
 ayarlardan kapatılabilir; bu sırada hiçbir veri bize veya üçüncü bir tarafa
 gönderilmez.
+
+### Satın alma ve uygulama doğrulaması
+
+1.1.9 ve sonraki sürümler, satın almaları doğrulamak ve dolandırıcılığı
+önlemek için düzenli olarak Cloudflare üzerindeki kendi sunucumuza bağlanır.
+Gönderilenler:
+
+- bu kurulum için üretilen rastgele bir kimlik (cihaz veya reklam kimliği
+  değildir; yeniden kurulumda değişir),
+- uygulama sürümü, uygulamaya ait doğrulama bilgileri ve ücretli özelliklerin
+  açık olup olmadığı,
+- satın alma yaptıysanız Google Play'in satın alma kaydı (sipariş numarası ve
+  satın alma belirteci; adınız veya ödeme bilginiz değil),
+- Google Play'den alınan doğrulama belirteci.
+
+Sunucumuz satın almayı ve belirteci Google'a doğrulatır. Google bu sırada
+cihaz ve uygulama bilgilerini kendi gizlilik politikasına göre işler.
+Kurulumun, satın almanın ve siparişin yalnızca geri çevrilemeyen özetlerini
+(hash), uygulama sürümünü, ilk ve son kontrol zamanını, satın almanın kullanım
+sayısını ve kontrolün sonucunu saklarız. IP adresiniz saklanmaz; yalnızca
+kötüye kullanımı sınırlamak için istek anında işlenir. Kayıtlar son kontrolden
+90 gün sonra silinir. Elle yaptığımız düzeltmeler ve işlem kaydı daha uzun
+tutulabilir. Bu veriler reklam veya profilleme için kullanılmaz.
+
+Doğrulama başarısız olursa uygulamanın kullanımı kısıtlanabilir. Sonucun
+yanlış olduğunu düşünüyorsanız aşağıdaki adrese yazın; bir insan inceleyip
+düzeltir.
 
 ### Saklama ve silme
 
@@ -88,7 +115,8 @@ etkilenmez.
 ### İzinler
 
 İnternet erişimi sayfaları ve sürüm politikasını kontrol etmek, reklamları
-yüklemek ve anonim kurulum sinyalini göndermek için kullanılır. Reklam kimliği izni (AD_ID), Google Mobile Ads SDK
+yüklemek, anonim kurulum sinyalini göndermek ve satın alma ile uygulamayı doğrulamak için
+kullanılır. Reklam kimliği izni (AD_ID), Google Mobile Ads SDK
 tarafından reklamlar için eklenir.
 Bildirim izni, değişiklikler hakkında bildirim göstermek için istenir.
 Pil optimizasyonu istisnası (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS), sizin
@@ -114,7 +142,9 @@ istediğiniz işlevleri ve satın alma, sizinle olan sözleşmenin ifasına daya
 Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de kişiselleştirilmiş
 reklamlar ve kullanım istatistiği rızanıza bağlıdır. Diğer ülkelerde reklamlar
 ve kullanım istatistiği, uygulamayı ücretsiz sunmaya ve geliştirmeye yönelik
-meşru menfaatimize dayanır. Google ve Cloudflare verileri yurt dışındaki
+meşru menfaatimize dayanır. Satın alma ve uygulama doğrulaması, satın alma için
+sözleşmenin ifasına, kötüye kullanımın önlenmesi için meşru menfaatimize
+dayanır. Google ve Cloudflare verileri yurt dışındaki
 sunucularda işleyebilir.
 
 KVKK'nın 11. maddesi, GDPR veya yaşadığınız yerin yasaları kapsamında
@@ -193,12 +223,38 @@ The number of extra site slots you have earned is stored only on your device.
 
 The one-time purchase that removes ads and lifts the site limit is handled by
 Google Play. We never see your payment details; Google Play processes them
-under its own privacy policy. The app only asks Google Play whether the
-purchase was made and stores that on your device.
+under its own privacy policy. The app asks Google Play whether the purchase
+was made and stores that on your device.
 
 To detect changes more reliably, the app blocks requests to known ad servers
 on monitored pages by default. You can turn this off in settings; no data is
 sent to us or any third party in the process.
+
+### Purchase and app verification
+
+Version 1.1.9 and later regularly contact our own server (running on
+Cloudflare) to verify purchases and prevent fraud. The app sends:
+
+- a random identifier made for this installation (not a device or advertising
+  ID; it changes when you reinstall),
+- the app version, verification information about the app and whether the paid
+  features are unlocked,
+- if you made a purchase, Google Play's purchase record (order number and
+  purchase token; not your name or payment details),
+- a verification token from Google Play.
+
+Our server has Google verify the purchase and the token. Google processes
+device and app information for this under its own privacy policy. We store only
+irreversible digests (hashes) of the installation, the purchase and the order,
+the app version, the time of the first and last check, a usage count for the
+purchase and the result of the check. Your IP address is not stored; it is
+only processed at request time to limit abuse. Records are deleted 90 days
+after the last check. Corrections we make by hand and their log entries may be
+kept longer. This data is not used for advertising or profiling.
+
+If verification fails, use of the app may be restricted. If you believe a
+result is wrong, write to the address below; a person will review and correct
+it.
 
 ### Storage and deletion
 
@@ -210,8 +266,8 @@ visited is unaffected.
 
 ### Permissions
 
-Internet access is used to check pages and the version policy, to load ads
-and to send the anonymous install signal. The advertising ID permission (AD_ID) is added by the Google Mobile Ads
+Internet access is used to check pages and the version policy, to load ads,
+to send the anonymous install signal and to verify purchases and the app. The advertising ID permission (AD_ID) is added by the Google Mobile Ads
 SDK for ads. Notification
 permission is requested to display alerts about changes. The battery
 optimization exemption (REQUEST_IGNORE_BATTERY_OPTIMIZATIONS) is requested so
@@ -236,7 +292,8 @@ request and the purchase are based on performing our contract with you. In the
 European Economic Area, the UK and Switzerland, personalized ads and usage
 statistics depend on your consent. In other countries, ads and usage statistics
 are based on our legitimate interest in offering the app for free and improving
-it. Google
+it. Purchase and app verification is based on performing our contract with
+you (purchases) and on our legitimate interest in preventing abuse. Google
 and Cloudflare may process data on servers in other countries.
 
 Under the GDPR, the Turkish KVKK (Article 11) or the laws where you live, you
