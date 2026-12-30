@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fluid Watch · Gizlilik Politikası / Privacy Policy</title>
+<meta name="description" content="Fluid Watch Website Monitor gizlilik politikası, KVKK aydınlatma metni, izinler ve veri silme. Privacy policy, permissions and data deletion.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+/* Colours and corner radii follow the app: ui/FluidWatchTheme.kt; the blue comes from the app icon. */
+:root {
+  --bg: #000; --card: #17181a; --nav: #202124; --selected: #414247; --line: #343539;
+  --text: #e3e4e7; --strong: #fff; --soft: #a9abb1; --accent: #4cc9ff;
+  --pad: 16px;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--text); font: 16px/1.65 Roboto, "Segoe UI", system-ui, -apple-system, sans-serif; overflow-wrap: break-word; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 var(--pad); }
+a { color: var(--accent); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+[hidden] { display: none !important; }
+
+header.wrap { display: flex; align-items: center; gap: 12px; padding-top: 20px; padding-bottom: 16px; }
+header img { width: 48px; height: 48px; border-radius: 13px; border: 1px solid var(--line); }
+header p { margin: 0; line-height: 1.3; }
+header .name { color: var(--strong); font-weight: 700; font-size: 18px; }
+header .sub { color: var(--soft); font-size: 14px; }
+.langs { margin-left: auto; display: flex; background: var(--nav); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.langs a { min-width: 44px; padding: 9px 12px; border-radius: 999px; text-align: center; font-size: 14px; line-height: 1.2; font-weight: 700; color: var(--soft); text-decoration: none; }
+.langs a[aria-current] { background: var(--selected); color: var(--strong); }
+
+/* The tab capsule: on top on wide screens, floating at the bottom on phones like in the app. */
+.tabs { position: sticky; top: 12px; z-index: 2; display: flex; gap: 2px; background: var(--nav); border: 1px solid var(--line); border-radius: 999px; padding: 4px; box-shadow: 0 10px 30px #000c; }
+.tabs a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 6px 10px; border-radius: 999px; color: var(--soft); font-size: 15px; font-weight: 600; line-height: 1.2; text-decoration: none; text-align: center; }
+.tabs svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tabs a[aria-current] { background: var(--selected); color: var(--strong); }
+.tabs a[aria-current] svg { color: var(--accent); }
+@media (hover: hover) { .tabs a:hover, .langs a:hover { color: var(--strong); } }
+
+/* Page title inside the four corner marks of the app icon. */
+.title { position: relative; margin: 32px 0 24px; padding: 24px; }
+.title::before { content: ""; position: absolute; inset: 0; pointer-events: none; border: 3px solid var(--accent); border-radius: 18px;
+  -webkit-mask: conic-gradient(#000 0 0) 0 0/34px 34px no-repeat, conic-gradient(#000 0 0) 100% 0/34px 34px no-repeat, conic-gradient(#000 0 0) 0 100%/34px 34px no-repeat, conic-gradient(#000 0 0) 100% 100%/34px 34px no-repeat;
+  mask: conic-gradient(#000 0 0) 0 0/34px 34px no-repeat, conic-gradient(#000 0 0) 100% 0/34px 34px no-repeat, conic-gradient(#000 0 0) 0 100%/34px 34px no-repeat, conic-gradient(#000 0 0) 100% 100%/34px 34px no-repeat; }
+h1 { margin: 0; color: var(--strong); font-size: clamp(27px, 6vw, 38px); line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+.title p { margin: 10px 0 0; color: var(--soft); max-width: 62ch; }
+.title .date { font-size: 14px; }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; margin: 12px 0; }
+.card > :last-child { margin-bottom: 0; }
+h2 { margin: 0 0 10px; color: var(--accent); font-size: 19px; line-height: 1.3; }
+h3 { margin: 20px 0 6px; color: var(--strong); font-size: 16px; line-height: 1.4; }
+.card p { margin: 0 0 12px; }
+.card ul, .card ol { margin: 0 0 12px; padding-left: 22px; }
+.card li { margin: 6px 0; }
+.card li::marker { color: var(--accent); }
+b { color: var(--strong); }
+
+.brief { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 12px; padding: 0; list-style: none; }
+.brief li { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; font-size: 15px; line-height: 1.5; color: var(--soft); }
+.brief b { display: block; margin-bottom: 4px; font-size: 16px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+th { text-align: left; color: var(--soft); font-size: 13px; font-weight: 600; }
+th, td { padding: 12px 12px 12px 0; vertical-align: top; border-top: 1px solid var(--line); }
+thead th { border-top: 0; padding-top: 0; }
+tbody th { color: var(--strong); font-size: 15px; }
+th:last-child, td:last-child { padding-right: 0; }
+
+footer.wrap { color: var(--soft); font-size: 14px; padding-top: 20px; padding-bottom: 48px; }
+
+@media (max-width: 640px) {
+  header .sub { display: none; }
+  .tabs { position: fixed; top: auto; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); border-radius: 31px; }
+  .tabs a { flex-direction: column; gap: 3px; font-size: 12.5px; padding: 7px 4px; border-radius: 27px; }
+  .title { margin-top: 12px; padding: 22px 20px; }
+  .card { padding: 18px 16px; }
+  .brief { grid-template-columns: 1fr; }
+  footer.wrap { padding-bottom: 120px; }
+  table, tbody, tr, th, td { display: block; }
+  thead { display: none; }
+  tr { border-top: 1px solid var(--line); padding: 14px 0; }
+  tbody tr:first-child { border-top: 0; padding-top: 0; }
+  tbody th, td { border: 0; padding: 0; }
+  tbody th { margin-bottom: 4px; }
+  td { margin-top: 6px; }
+  td::before { content: attr(data-l); display: block; color: var(--soft); font-size: 13px; }
+}
+@media print { .tabs, .langs { display: none; } }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-2.9 8.2-7 10-4.100-1.800-7-5.400-7-10V6z"/><path d="M9 12l2.200 2.200L15.200 10"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3"/></symbol>
+  <symbol id="i-bin" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6.500 7l1 13h9l1-13M10 11v5M14 11v5"/></symbol>
+</svg>
+
+<header class="wrap">
+  <img src="icon.png" alt="" width="48" height="48">
+  <div>
+    <p class="name">Fluid Watch</p>
+    <p class="sub">Website Monitor</p>
+  </div>
+  <nav class="langs" aria-label="Dil / Language">
+    <a href="#tr-gizlilik" data-to="tr" lang="tr" aria-label="Türkçe">TR</a>
+    <a href="#en-privacy" data-to="en" lang="en" aria-label="English">EN</a>
+  </nav>
+</header>
+
+<!-- ==================== TÜRKÇE ==================== -->
+<div class="wrap" data-lang="tr" lang="tr">
+<nav class="tabs" aria-label="Bölümler">
+  <a href="#tr-gizlilik"><svg aria-hidden="true"><use href="#i-shield"/></svg>Gizlilik</a>
+  <a href="#tr-kvkk"><svg aria-hidden="true"><use href="#i-doc"/></svg>KVKK</a>
+  <a href="#tr-izinler"><svg aria-hidden="true"><use href="#i-key"/></svg>İzinler</a>
+  <a href="#tr-silme"><svg aria-hidden="true"><use href="#i-bin"/></svg>Veri silme</a>
+</nav>
+
+<main id="tr-gizlilik" data-title="Gizlilik Politikası">
+  <div class="title">
+    <h1>Gizlilik politikası</h1>
+    <p>Fluid Watch Website Monitor uygulamasının hangi verileri, neden işlediğini anlatır.</p>
+    <p class="date">Yürürlük tarihi: 30 Aralık 2026</p>
+  </div>
+
+  <ul class="brief">
+    <li><b>Siteleriniz telefonunuzda kalır</b>İzlediğiniz adresler, metinler ve görüntüler bize gönderilmez.</li>
+    <li><b>Hesap açmazsınız</b>Uygulama adınızı, e-postanızı veya telefon numaranızı istemez.</li>
+    <li><b>Reklam gösterilir</b>Reklamları Google AdMob sunar. Tek seferlik satın almayla kalkar.</li>
+    <li><b>Ödeme bilginizi görmeyiz</b>Ödemeyi Google Play alır. Biz yalnızca satın almanın geçerli olup olmadığını doğrularız.</li>
+  </ul>
+
+  <section class="card">
+    <h2>1. Telefonunuzda saklananlar</h2>
+    <p>Uygulama; eklediğiniz site adreslerini, seçtiğiniz alanı ve takip ayarlarını, kontrol sonuçlarını ve değişiklik geçmişini telefonunuzda saklar. Seçtiğiniz alanın metni ve görüntüsü de karşılaştırma için saklanabilir. Bunlar bize gönderilmez ve yayımlanmaz.</p>
+    <p>İzlediğiniz sayfalar kişisel bilgi içerebilir, bu yüzden site seçerken dikkatli olun. Sitelerin kullanım koşullarına ve telif haklarına uymak sizin sorumluluğunuzdadır.</p>
+  </section>
+
+  <section class="card">
+    <h2>2. Uygulamanın bağlandığı yerler</h2>
+    <ul>
+      <li><b>İzlediğiniz siteler:</b> Uygulama, sayfaları ve site simgelerini yüklemek için bu sitelere bağlanır. Site çerezleri ve oturum bilgileri kullanılabilir. Siteler ve yükledikleri üçüncü taraf içerikler, IP adresiniz gibi bağlantı bilgilerini kendi politikalarına göre işleyebilir.</li>
+      <li><b>Google arama:</b> Site eklerken Google ile arama yaparsanız Google'a bağlanılır.</li>
+      <li><b>GitHub:</b> Uygulama ekrana her gelişinde, desteklenen en düşük sürümü GitHub'dan okur. GitHub bu bağlantının bilgilerini kendi politikasına göre işleyebilir.</li>
+      <li><b>Kendi sunucumuz:</b> Cloudflare üzerinde çalışır. Ne gönderildiği 3. ve 6. bölümlerde yazar.</li>
+    </ul>
+    <p>Uygulamada üçüncü taraf analiz aracı yoktur. Değişiklikleri daha doğru algılamak için, izlenen sayfalarda bilinen reklam sunucularına giden istekler varsayılan olarak engellenir. Bunu ayarlardan kapatabilirsiniz; bu özellik bize veya başkasına veri göndermez.</p>
+  </section>
+
+  <section class="card">
+    <h2>3. Anonim kullanım istatistiği</h2>
+    <p>Uygulamanın kaç cihazda ve hangi sürümlerde kullanıldığını sayabilmek için, ilk açılışta ve her güncellemeden sonra bir kez sunucumuza küçük bir sinyal gönderilir. İçinde yalnızca şunlar bulunur:</p>
+    <ul>
+      <li>uygulamanın ürettiği rastgele bir kurulum kimliği (cihaz veya reklam kimliği değildir, yeniden kurulumda değişir),</li>
+      <li>uygulama sürümü,</li>
+      <li>telefon modeli,</li>
+      <li>telefonun dil ve bölge ayarı (örneğin <code>tr-TR</code>),</li>
+      <li>Android sürümü.</li>
+    </ul>
+    <p>Adınız, e-posta adresiniz, konumunuz, izlediğiniz siteler ve sayfa içerikleri gönderilmez. IP adresiniz saklanmaz; yalnızca kötüye kullanımı sınırlamak için istek anında işlenir. Bu veriler reklam veya profilleme için kullanılmaz. Kayıtlar 24 ay sonra kendiliğinden silinir.</p>
+    <p>Sinyali <b>Ayarlar &gt; Hakkında &gt; Anonim kullanım istatistiği</b> anahtarıyla kapatabilirsiniz. Kapattığınızda kurulum kimliği telefonunuzdan silinir. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de bu özellik kapalı gelir ve yalnızca siz açarsanız çalışır (1.1.5 ve sonrası).</p>
+  </section>
+
+  <section class="card">
+    <h2>4. Reklamlar</h2>
+    <p>Uygulama, ana ekranda bir banner reklam ve ek site hakkı açmak için isteğe bağlı ödüllü reklam gösterir. Bunun için Google AdMob (Google Mobile Ads SDK) kullanılır. Google; reklam kimliği, IP adresi, cihaz ve uygulama bilgileri ile reklam etkileşimlerini reklam sunmak, ölçmek, kişiselleştirmek ve dolandırıcılığı önlemek için toplayıp işleyebilir. Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites">Google verileri nasıl kullanır</a>.</p>
+    <p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de kişiselleştirilmiş reklamlar için Google'ın onay ekranıyla izniniz istenir. Tercihinizi <b>Ayarlar &gt; Hakkında &gt; Reklam gizlilik ayarları</b> ile değiştirebilirsiniz. Reklam kimliğinizi Android ayarlarından sıfırlayabilir veya silebilirsiniz.</p>
+    <p>Kazandığınız ek site hakkı sayısı yalnızca telefonunuzda saklanır.</p>
+  </section>
+
+  <section class="card">
+    <h2>5. Uygulama içi satın alma</h2>
+    <p>Reklamları kaldıran ve site sınırını açan tek seferlik satın alma Google Play üzerinden yapılır. Ödeme bilgilerinizi görmeyiz; Google Play bunları kendi gizlilik politikasına göre işler. Uygulama, satın almanın yapılıp yapılmadığını Google Play'e sorar ve sonucu telefonunuzda saklar.</p>
+  </section>
+
+  <section class="card">
+    <h2>6. Satın alma ve uygulama doğrulaması</h2>
+    <p>1.1.9 ve sonraki sürümler, satın almaları doğrulamak ve dolandırıcılığı önlemek için düzenli olarak sunucumuza bağlanır. Gönderilenler:</p>
+    <ul>
+      <li>bu kurulum için üretilen rastgele bir kimlik (cihaz veya reklam kimliği değildir, yeniden kurulumda değişir),</li>
+      <li>uygulama sürümü, uygulamaya ait doğrulama bilgileri ve ücretli özelliklerin açık olup olmadığı,</li>
+      <li>satın alma yaptıysanız Google Play'in satın alma kaydı (sipariş numarası ve satın alma belirteci; adınız veya ödeme bilginiz değil),</li>
+      <li>Google Play'den alınan doğrulama belirteci.</li>
+    </ul>
+    <p>Sunucumuz satın almayı ve belirteci Google'a doğrulatır. Google bu sırada cihaz ve uygulama bilgilerini kendi gizlilik politikasına göre işler.</p>
+    <p><b>Sakladıklarımız:</b> kurulumun, satın almanın ve siparişin yalnızca geri çevrilemeyen özetleri (hash), uygulama sürümü, ilk ve son kontrol zamanı, satın almanın kullanım sayısı ve kontrolün sonucu. IP adresiniz saklanmaz; yalnızca kötüye kullanımı sınırlamak için istek anında işlenir. Kayıtlar son kontrolden 90 gün sonra silinir. Elle yaptığımız düzeltmeler ve işlem kaydı daha uzun tutulabilir. Bu veriler reklam veya profilleme için kullanılmaz.</p>
+    <p>Doğrulama başarısız olursa uygulamanın kullanımı kısıtlanabilir. Sonucun yanlış olduğunu düşünüyorsanız bize yazın; bir insan inceleyip düzeltir.</p>
+  </section>
+
+  <section class="card">
+    <h2>7. Bize yazarsanız</h2>
+    <p><b>Sorun bildir</b> düğmesi e-posta uygulamanızı açar ve uygulama sürümünü, telefon modelini ve Android sürümünü hazır yazar. Göndermeden önce görür ve silebilirsiniz; uygulama kendiliğinden e-posta göndermez. E-posta adresinizi ve yazdıklarınızı yalnızca size yanıt vermek ve sorunu çözmek için kullanırız.</p>
+  </section>
+
+  <section class="card">
+    <h2>8. Hukuki dayanak ve yurt dışı</h2>
+    <p>Uygulamanın istediğiniz işlevleri ve satın alma, sizinle olan sözleşmenin ifasına dayanır. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de kişiselleştirilmiş reklamlar ve kullanım istatistiği rızanıza bağlıdır. Diğer ülkelerde bunlar, uygulamayı ücretsiz sunmaya ve geliştirmeye yönelik meşru menfaatimize dayanır. Doğrulama; satın alma için sözleşmenin ifasına, kötüye kullanımın önlenmesi için meşru menfaatimize dayanır.</p>
+    <p>Google ve Cloudflare verileri yurt dışındaki sunucularda işleyebilir. Türkiye'deki kullanıcılar için maddeler <a href="#tr-kvkk">KVKK aydınlatma metninde</a> yazar.</p>
+  </section>
+
+  <section class="card">
+    <h2>9. Haklarınız</h2>
+    <p>KVKK'nın 11. maddesi, GDPR veya yaşadığınız yerin yasaları kapsamında verilerinize erişme, düzeltme, silme, işlemeye itiraz etme ve rızanızı geri alma haklarınız vardır. Bunun için aşağıdaki adrese yazabilirsiniz. Kişisel Verileri Koruma Kurumu'na veya ülkenizdeki denetim makamına da şikâyette bulunabilirsiniz.</p>
+    <p>Verilerinizi para karşılığı satmıyoruz. ABD'nin bazı eyaletlerinde reklam amaçlı paylaşımı "Reklam gizlilik ayarları" ile reddedebilirsiniz.</p>
+  </section>
+
+  <section class="card">
+    <h2>10. Çocuklar</h2>
+    <p>Uygulama çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p>
+  </section>
+
+  <section class="card">
+    <h2>11. İletişim</h2>
+    <p>Gizlilikle ilgili her konuda bize yazabilirsiniz. Veri sorumlusu, uygulamanın geliştiricisidir:</p>
+    <p><b>Fluid Galaxy Labs</b> (bireysel geliştirici), Türkiye<br>E-posta: <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></p>
+    <p>Fluid Galaxy Labs bir şirket veya tüzel kişi değildir; uygulamayı tek başına geliştirip yayımlayan kişinin kullandığı stüdyo adıdır. KVKK veya GDPR kapsamında geçerli bir başvuru yaparsanız geliştiricinin resmî kimlik bilgilerini e-postayla iletiriz.</p>
+    <p>Yürürlük tarihi: 30 Aralık 2026</p>
+  </section>
+</main>
+
+<main id="tr-kvkk" data-title="KVKK Aydınlatma Metni">
+  <div class="title">
+    <h1>KVKK aydınlatma metni</h1>
+    <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca, Fluid Watch kullanıcılarını bilgilendirmek için hazırlanmıştır.</p>
+    <p class="date">Yürürlük tarihi: 30 Aralık 2026</p>
+  </div>
+
+  <section class="card">
+    <h2>1. Veri sorumlusu</h2>
+    <p>Veri sorumlusu, Fluid Watch Website Monitor uygulamasının geliştiricisidir:</p>
+    <p><b>Fluid Galaxy Labs</b> (bireysel geliştirici), Türkiye<br>E-posta: <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></p>
+    <p>Fluid Galaxy Labs bir şirket veya tüzel kişi değildir; uygulamayı tek başına geliştirip yayımlayan kişinin kullandığı stüdyo adıdır. KVKK veya GDPR kapsamında geçerli bir başvuru yaparsanız geliştiricinin resmî kimlik bilgilerini e-postayla iletiriz.</p>
+  </section>
+
+  <section class="card">
+    <h2>2. Hangi veri, neden, hangi maddeye göre?</h2>
+    <table>
+      <thead><tr><th>Veri</th><th>Amaç</th><th>Hukuki sebep</th><th>Süre</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Kullanım istatistiği</th>
+          <td data-l="Amaç">Uygulamanın kaç cihazda ve hangi sürümlerde kullanıldığını saymak. Rastgele kurulum kimliği, uygulama sürümü, telefon modeli, dil ve bölge ayarı, Android sürümü gönderilir.</td>
+          <td data-l="Hukuki sebep">Meşru menfaat (m.&nbsp;5/2-f)</td>
+          <td data-l="Süre">24 ay</td>
+        </tr>
+        <tr>
+          <th scope="row">Satın alma kaydı</th>
+          <td data-l="Amaç">Satın almayı doğrulamak ve ücretli özellikleri açmak. Sipariş numarası ve satın alma belirteci gönderilir, yalnızca özetleri saklanır.</td>
+          <td data-l="Hukuki sebep">Sözleşmenin ifası (m.&nbsp;5/2-c)</td>
+          <td data-l="Süre">Son kontrolden sonra 90 gün</td>
+        </tr>
+        <tr>
+          <th scope="row">Uygulama doğrulama bilgileri</th>
+          <td data-l="Amaç">Dolandırıcılığı ve kötüye kullanımı önlemek. Rastgele kurulum kimliği, uygulama sürümü, doğrulama bilgileri ve kontrolün sonucu işlenir.</td>
+          <td data-l="Hukuki sebep">Meşru menfaat (m.&nbsp;5/2-f)</td>
+          <td data-l="Süre">Son kontrolden sonra 90 gün. Elle yapılan düzeltmeler ve işlem kaydı daha uzun tutulabilir.</td>
+        </tr>
+        <tr>
+          <th scope="row">IP adresi</th>
+          <td data-l="Amaç">Sunucumuza gelen aşırı istekleri sınırlamak.</td>
+          <td data-l="Hukuki sebep">Meşru menfaat (m.&nbsp;5/2-f)</td>
+          <td data-l="Süre">Saklanmaz, istek anında işlenir</td>
+        </tr>
+        <tr>
+          <th scope="row">Reklam verileri</th>
+          <td data-l="Amaç">Reklam göstermek ve ölçmek, böylece uygulamayı ücretsiz sunmak. Reklam kimliği, IP adresi, cihaz ve uygulama bilgileri ile reklam etkileşimlerini Google toplar.</td>
+          <td data-l="Hukuki sebep">Meşru menfaat (m.&nbsp;5/2-f)</td>
+          <td data-l="Süre">Google'ın politikasına göre</td>
+        </tr>
+        <tr>
+          <th scope="row">E-posta yazışması</th>
+          <td data-l="Amaç">Size yanıt vermek, sorunu çözmek ve KVKK başvurunuzu sonuçlandırmak. E-posta adresiniz ve yazdıklarınız işlenir.</td>
+          <td data-l="Hukuki sebep">Meşru menfaat (m.&nbsp;5/2-f), başvurularda hukuki yükümlülük (m.&nbsp;5/2-ç)</td>
+          <td data-l="Süre">Konu sonuçlanana ve kayda gerek kalmayana kadar</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>3. Veriler nasıl toplanır?</h2>
+    <p>Veriler, uygulamayı kullanırken internet üzerinden <b>tamamen otomatik yollarla</b> toplanır: uygulamanın sunucumuza gönderdiği istekler, Google Play ve uygulamadaki Google reklam aracı aracılığıyla. E-posta yazışmasındaki verileri siz gönderirsiniz.</p>
+    <p>İzlediğiniz site adresleri, sayfa metinleri, görüntüler ve değişiklik geçmişi yalnızca telefonunuzda durur, bize ulaşmaz.</p>
+  </section>
+
+  <section class="card">
+    <h2>4. Kimlere aktarılır?</h2>
+    <ul>
+      <li><b>Cloudflare:</b> Sunucumuzu barındırır. İstatistik ve doğrulama kayıtları burada tutulur.</li>
+      <li><b>Google:</b> Satın almayı ve uygulamayı doğrular, reklamları sunar, e-posta hizmetimizi sağlar.</li>
+      <li><b>GitHub:</b> Uygulama, desteklenen sürüm bilgisini buradan okur. Bu sırada IP adresiniz gibi bağlantı bilgileri GitHub'a ulaşır.</li>
+      <li><b>Yetkili kurumlar:</b> Kanunen zorunlu olduğumuzda.</li>
+    </ul>
+    <p>Google, Cloudflare ve GitHub yurt dışında sunucu kullandığı için bu veriler yurt dışına aktarılabilir. Yurt dışına aktarım KVKK'nın 9. maddesine tabidir.</p>
+  </section>
+
+  <section class="card">
+    <h2>5. Haklarınız ve başvuru</h2>
+    <p>KVKK'nın 11. maddesine göre verilerinizin işlenip işlenmediğini öğrenebilir, bilgi isteyebilir, kimlere aktarıldığını sorabilir, düzeltilmesini veya silinmesini isteyebilir, yalnızca otomatik sistemlerle yapılan analiz sonucunda aleyhinize çıkan bir sonuca itiraz edebilir ve kanuna aykırı işleme nedeniyle uğradığınız zararın giderilmesini talep edebilirsiniz.</p>
+    <p>Başvurunuzu <a href="mailto:fluidgalaxylabs@gmail.com?subject=KVKK%20ba%C5%9Fvurusu">fluidgalaxylabs@gmail.com</a> adresine gönderebilirsiniz. En geç 30 gün içinde yanıtlarız. Yanıtı yetersiz bulursanız veya süresinde yanıt alamazsanız <a href="https://www.kvkk.gov.tr/">Kişisel Verileri Koruma Kurulu</a>'na şikâyette bulunabilirsiniz.</p>
+    <p>Bu metin yalnızca bilgilendirme içindir, onay istemez.</p>
+  </section>
+</main>
+
+<main id="tr-izinler" data-title="İzinler">
+  <div class="title">
+    <h1>İzinler</h1>
+    <p>Uygulamanın kullandığı Android izinleri ve nedenleri. Konum, kamera, mikrofon, rehber ve dosya izni istenmez.</p>
+  </div>
+  <section class="card">
+    <h2>Sizin seçiminize bağlı olanlar</h2>
+    <h3>Bildirimler</h3>
+    <p>İzlediğiniz sayfada değişiklik olduğunda haber vermek için istenir. Vermezseniz değişiklikleri uygulamanın içinden görürsünüz.</p>
+    <h3>Pil optimizasyonu istisnası</h3>
+    <p>Planladığınız kontrollerin telefon boştayken de zamanında yapılabilmesi için istenir. İsteğe bağlıdır ve veri toplamaz.</p>
+  </section>
+  <section class="card">
+    <h2>Android'in sormadan verdikleri</h2>
+    <h3>İnternet ve ağ durumu</h3>
+    <p>Sayfaları ve sürüm bilgisini kontrol etmek, reklamları yüklemek, anonim istatistik sinyalini göndermek, satın alma ile uygulamayı doğrulamak ve bağlantı olup olmadığını görmek için kullanılır.</p>
+    <h3>Reklam kimliği</h3>
+    <p>Google Mobile Ads SDK tarafından reklamlar için eklenir. Kimliği Android ayarlarından sıfırlayabilir veya silebilirsiniz.</p>
+  </section>
+</main>
+
+<main id="tr-silme" data-title="Veri Silme">
+  <div class="title">
+    <h1>Veri silme</h1>
+    <p>Uygulamada hesap yoktur. Verilerinizin çoğu telefonunuzdadır ve kendiniz silebilirsiniz.</p>
+  </div>
+  <section class="card">
+    <h2>Telefonunuzdaki veriler</h2>
+    <ul>
+      <li><b>Bir takip:</b> Ana ekranda sitenin çöp kutusu simgesine dokunun. Site ve kayıtlı görüntüsü silinir, değişiklik geçmişi kalır.</li>
+      <li><b>Değişiklik geçmişi:</b> Geçmiş ekranında <b>Geçmişi temizle</b>'ye dokunun.</li>
+      <li><b>Kurulum kimliği:</b> Ayarlar &gt; Hakkında bölümünde <b>Anonim kullanım istatistiği</b>'ni kapatın.</li>
+      <li><b>Her şey:</b> Uygulamayı kaldırın. Site çerezleri ve önbellek dahil, uygulamanın telefondaki bütün verileri silinir. Android yedeği kapalı olduğu için geri getirilemez.</li>
+    </ul>
+    <p>Satın almanız Google hesabınızda kalır. Uygulamayı yeniden kurarsanız geri yüklenir.</p>
+  </section>
+  <section class="card">
+    <h2>Sunucumuzdaki kayıtlar</h2>
+    <ul>
+      <li><b>İstatistik kayıtları</b> 24 ay sonra kendiliğinden silinir.</li>
+      <li><b>Doğrulama kayıtları</b> son kontrolden 90 gün sonra kendiliğinden silinir.</li>
+    </ul>
+    <p>Daha önce silinmesini isterseniz <a href="mailto:fluidgalaxylabs@gmail.com?subject=Veri%20silme%20talebi">fluidgalaxylabs@gmail.com</a> adresine yazın. Satın alma yaptıysanız Google Play sipariş numaranızı ekleyin, kaydı bununla bulabiliriz. Diğer kayıtlarda adınız veya e-postanız olmadığı için hangisinin size ait olduğunu belirleyemeyebiliriz.</p>
+  </section>
+  <section class="card">
+    <h2>Başka şirketlerdeki veriler</h2>
+    <p>Reklam kimliğinizi Android ayarlarından silebilirsiniz. Google Play'deki satın alma kayıtlarını Google, izlediğiniz sitelerdeki verileri ise o siteler yönetir; uygulamayı kaldırmak bunları silmez.</p>
+  </section>
+</main>
+</div>
+
+<!-- ==================== ENGLISH ==================== -->
+<div class="wrap" data-lang="en" lang="en">
+<nav class="tabs" aria-label="Sections">
+  <a href="#en-privacy"><svg aria-hidden="true"><use href="#i-shield"/></svg>Privacy</a>
+  <a href="#en-kvkk"><svg aria-hidden="true"><use href="#i-doc"/></svg>KVKK</a>
+  <a href="#en-permissions"><svg aria-hidden="true"><use href="#i-key"/></svg>Permissions</a>
+  <a href="#en-deletion"><svg aria-hidden="true"><use href="#i-bin"/></svg>Deletion</a>
+</nav>
+
+<main id="en-privacy" data-title="Privacy Policy">
+  <div class="title">
+    <h1>Privacy policy</h1>
+    <p>What data the Fluid Watch Website Monitor app processes, and why.</p>
+    <p class="date">Effective date: 30 December 2026</p>
+  </div>
+
+  <ul class="brief">
+    <li><b>Your sites stay on your phone</b>The addresses, text and images you monitor are not sent to us.</li>
+    <li><b>No account</b>The app does not ask for your name, email address or phone number.</li>
+    <li><b>The app shows ads</b>Google AdMob serves them. A one-time purchase removes them.</li>
+    <li><b>We never see payment details</b>Google Play takes the payment. We only verify that the purchase is valid.</li>
+  </ul>
+
+  <section class="card">
+    <h2>1. Stored on your phone</h2>
+    <p>The app stores the website addresses you add, the area you select and your monitoring settings, check results and change history on your phone. Text and images of the selected area may also be stored for comparison. They are not sent to us or published.</p>
+    <p>Monitored pages can contain personal information, so choose sites carefully. You are responsible for respecting the terms of use and copyright of the sites you monitor.</p>
+  </section>
+
+  <section class="card">
+    <h2>2. What the app connects to</h2>
+    <ul>
+      <li><b>The sites you monitor:</b> The app connects to them to load pages and site icons. Website cookies and session information may be used. Those sites and the third-party content they load may process connection information such as your IP address under their own policies.</li>
+      <li><b>Google search:</b> If you search with Google while adding a site, the app connects to Google.</li>
+      <li><b>GitHub:</b> Each time the app comes to the foreground, it reads the lowest supported version from GitHub. GitHub may process information about that connection under its own policy.</li>
+      <li><b>Our own server:</b> It runs on Cloudflare. Sections 3 and 6 list what is sent.</li>
+    </ul>
+    <p>The app does not include a third-party analytics tool. To detect changes more reliably, requests to known ad servers on monitored pages are blocked by default. You can turn this off in settings; the feature sends no data to us or anyone else.</p>
+  </section>
+
+  <section class="card">
+    <h2>3. Anonymous usage statistics</h2>
+    <p>So that we can count how many devices and which versions use the app, it sends one small signal to our server on first launch and once after each update. The signal contains only:</p>
+    <ul>
+      <li>a random install ID generated by the app (not a device or advertising ID; it changes when you reinstall),</li>
+      <li>the app version,</li>
+      <li>the phone model,</li>
+      <li>the phone's language and region setting (for example <code>tr-TR</code>),</li>
+      <li>the Android version.</li>
+    </ul>
+    <p>Your name, email address, location, monitored sites and page contents are not sent. Your IP address is not stored; it is only processed at request time to limit abuse. This data is not used for advertising or profiling. Records are deleted automatically after 24 months.</p>
+    <p>You can turn the signal off with the <b>Settings &gt; About &gt; Anonymous usage statistics</b> switch; the install ID is then erased from your phone. In the European Economic Area, the UK and Switzerland it is off by default and only works if you turn it on (version 1.1.5 and later).</p>
+  </section>
+
+  <section class="card">
+    <h2>4. Advertising</h2>
+    <p>The app shows a banner ad on the home screen and optional rewarded ads that unlock extra site slots, using Google AdMob (Google Mobile Ads SDK). Google may collect and process the advertising ID, IP address, device and app information, and ad interactions to serve, measure and personalize ads and to prevent fraud. Details: <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>.</p>
+    <p>In the European Economic Area, the UK and Switzerland you are asked for consent to personalized ads through Google's consent form. You can change this choice under <b>Settings &gt; About &gt; Ad privacy settings</b>. You can reset or delete your advertising ID in Android settings.</p>
+    <p>The number of extra site slots you have earned is stored only on your phone.</p>
+  </section>
+
+  <section class="card">
+    <h2>5. In-app purchase</h2>
+    <p>The one-time purchase that removes ads and lifts the site limit is handled by Google Play. We never see your payment details; Google Play processes them under its own privacy policy. The app asks Google Play whether the purchase was made and stores the result on your phone.</p>
+  </section>
+
+  <section class="card">
+    <h2>6. Purchase and app verification</h2>
+    <p>Version 1.1.9 and later regularly contact our server to verify purchases and prevent fraud. The app sends:</p>
+    <ul>
+      <li>a random identifier made for this installation (not a device or advertising ID; it changes when you reinstall),</li>
+      <li>the app version, verification information about the app and whether the paid features are unlocked,</li>
+      <li>if you made a purchase, Google Play's purchase record (order number and purchase token; not your name or payment details),</li>
+      <li>a verification token from Google Play.</li>
+    </ul>
+    <p>Our server has Google verify the purchase and the token. Google processes device and app information for this under its own privacy policy.</p>
+    <p><b>What we store:</b> only irreversible digests (hashes) of the installation, the purchase and the order, the app version, the time of the first and last check, a usage count for the purchase and the result of the check. Your IP address is not stored; it is only processed at request time to limit abuse. Records are deleted 90 days after the last check. Corrections we make by hand and their log entries may be kept longer. This data is not used for advertising or profiling.</p>
+    <p>If verification fails, use of the app may be restricted. If you believe a result is wrong, write to us; a person will review and correct it.</p>
+  </section>
+
+  <section class="card">
+    <h2>7. If you write to us</h2>
+    <p>The <b>Report a problem</b> button opens your email app with the app version, phone model and Android version filled in. You see this before sending and can delete it; the app never sends email by itself. We use your email address and message only to answer you and solve the problem.</p>
+  </section>
+
+  <section class="card">
+    <h2>8. Legal bases and transfers</h2>
+    <p>The features you request and the purchase are based on performing our contract with you. In the European Economic Area, the UK and Switzerland, personalized ads and usage statistics depend on your consent. In other countries they are based on our legitimate interest in offering the app for free and improving it. Verification is based on performing our contract with you (purchases) and on our legitimate interest in preventing abuse.</p>
+    <p>Google and Cloudflare may process data on servers in other countries.</p>
+  </section>
+
+  <section class="card">
+    <h2>9. Your rights</h2>
+    <p>Under the GDPR, the Turkish KVKK (Article 11) or the laws where you live, you may have the right to access, correct or delete your data, to object to its processing and to withdraw consent. To do so, write to the address below. You can also complain to your local data protection authority.</p>
+    <p>We do not sell your data for money. In some US states you can opt out of sharing for advertising under "Ad privacy settings".</p>
+  </section>
+
+  <section class="card">
+    <h2>10. Children</h2>
+    <p>The app is not directed at children and does not knowingly collect personal data from children.</p>
+  </section>
+
+  <section class="card">
+    <h2>11. Contact</h2>
+    <p>Write to us about anything related to privacy. The data controller is the app's developer:</p>
+    <p><b>Fluid Galaxy Labs</b> (individual developer), Türkiye<br>Email: <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></p>
+    <p>Fluid Galaxy Labs is not a company or legal entity; it is the studio name of the person who develops and publishes the app on their own. If you make a valid request under the KVKK or GDPR, we send you the developer's official identity details by email.</p>
+    <p>Effective date: 30 December 2026</p>
+  </section>
+</main>
+
+<main id="en-kvkk" data-title="KVKK Notice (Türkiye)">
+  <div class="title">
+    <h1>KVKK notice for users in Türkiye</h1>
+    <p>Information under Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK). This is a translation; the Turkish text prevails.</p>
+    <p class="date">Effective date: 30 December 2026</p>
+  </div>
+
+  <section class="card">
+    <h2>1. Data controller</h2>
+    <p>The data controller is the developer of Fluid Watch Website Monitor:</p>
+    <p><b>Fluid Galaxy Labs</b> (individual developer), Türkiye<br>Email: <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></p>
+    <p>Fluid Galaxy Labs is not a company or legal entity; it is the studio name of the person who develops and publishes the app on their own. If you make a valid request under the KVKK or GDPR, we send you the developer's official identity details by email.</p>
+  </section>
+
+  <section class="card">
+    <h2>2. Which data, why, and under which article?</h2>
+    <table>
+      <thead><tr><th>Data</th><th>Purpose</th><th>Legal ground</th><th>Kept for</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row">Usage statistics</th>
+          <td data-l="Purpose">Counting how many devices and which versions use the app. A random install ID, app version, phone model, language and region setting and Android version are sent.</td>
+          <td data-l="Legal ground">Legitimate interest (Art.&nbsp;5/2-f)</td>
+          <td data-l="Kept for">24 months</td>
+        </tr>
+        <tr>
+          <th scope="row">Purchase record</th>
+          <td data-l="Purpose">Verifying the purchase and unlocking the paid features. The order number and purchase token are sent; only their digests are stored.</td>
+          <td data-l="Legal ground">Performance of a contract (Art.&nbsp;5/2-c)</td>
+          <td data-l="Kept for">90 days after the last check</td>
+        </tr>
+        <tr>
+          <th scope="row">App verification information</th>
+          <td data-l="Purpose">Preventing fraud and abuse. A random installation identifier, app version, verification information and the result of the check are processed.</td>
+          <td data-l="Legal ground">Legitimate interest (Art.&nbsp;5/2-f)</td>
+          <td data-l="Kept for">90 days after the last check. Corrections made by hand and their log entries may be kept longer.</td>
+        </tr>
+        <tr>
+          <th scope="row">IP address</th>
+          <td data-l="Purpose">Limiting excessive requests to our server.</td>
+          <td data-l="Legal ground">Legitimate interest (Art.&nbsp;5/2-f)</td>
+          <td data-l="Kept for">Not stored, processed at request time</td>
+        </tr>
+        <tr>
+          <th scope="row">Advertising data</th>
+          <td data-l="Purpose">Showing and measuring ads so that the app can be offered for free. Google collects the advertising ID, IP address, device and app information and ad interactions.</td>
+          <td data-l="Legal ground">Legitimate interest (Art.&nbsp;5/2-f)</td>
+          <td data-l="Kept for">According to Google's policy</td>
+        </tr>
+        <tr>
+          <th scope="row">Email correspondence</th>
+          <td data-l="Purpose">Answering you, solving the problem and handling your KVKK request. Your email address and message are processed.</td>
+          <td data-l="Legal ground">Legitimate interest (Art.&nbsp;5/2-f); legal obligation for requests (Art.&nbsp;5/2-ç)</td>
+          <td data-l="Kept for">Until the matter is closed and the record is no longer needed</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>3. How is the data collected?</h2>
+    <p>Data is collected over the internet <b>by fully automatic means</b> while you use the app: through the requests the app sends to our server, through Google Play and through Google's ad component in the app. You send the data in email correspondence yourself.</p>
+    <p>The site addresses you monitor, page text, images and change history stay on your phone and do not reach us.</p>
+  </section>
+
+  <section class="card">
+    <h2>4. Who receives it?</h2>
+    <ul>
+      <li><b>Cloudflare:</b> hosts our server, where statistics and verification records are kept.</li>
+      <li><b>Google:</b> verifies the purchase and the app, serves the ads and provides our email service.</li>
+      <li><b>GitHub:</b> the app reads the supported version from here. Connection information such as your IP address reaches GitHub in the process.</li>
+      <li><b>Public authorities:</b> when the law requires it.</li>
+    </ul>
+    <p>Because Google, Cloudflare and GitHub use servers outside Türkiye, this data may be transferred abroad. Transfers abroad are governed by Article 9 of the KVKK.</p>
+  </section>
+
+  <section class="card">
+    <h2>5. Your rights and requests</h2>
+    <p>Under Article 11 of the KVKK you can learn whether your data is processed, request information, ask who received it, have it corrected or deleted, object to an unfavourable result based solely on automated analysis, and claim compensation for damage caused by unlawful processing.</p>
+    <p>Send your request to <a href="mailto:fluidgalaxylabs@gmail.com?subject=KVKK%20request">fluidgalaxylabs@gmail.com</a>. We answer within 30 days at the latest. If the answer is insufficient or late, you can complain to the <a href="https://www.kvkk.gov.tr/">Personal Data Protection Board</a>.</p>
+    <p>This text is for information only and does not ask for consent.</p>
+  </section>
+</main>
+
+<main id="en-permissions" data-title="Permissions">
+  <div class="title">
+    <h1>Permissions</h1>
+    <p>The Android permissions the app uses, and why. It does not ask for location, camera, microphone, contacts or file access.</p>
+  </div>
+  <section class="card">
+    <h2>Your choice</h2>
+    <h3>Notifications</h3>
+    <p>Requested to alert you when a page you monitor changes. Without it, you see changes inside the app.</p>
+    <h3>Battery optimization exemption</h3>
+    <p>Requested so that the checks you schedule can run on time while the phone is idle. It is optional and collects no data.</p>
+  </section>
+  <section class="card">
+    <h2>Granted by Android without asking</h2>
+    <h3>Internet and network state</h3>
+    <p>Used to check pages and the supported version, load ads, send the anonymous statistics signal, verify purchases and the app, and see whether there is a connection.</p>
+    <h3>Advertising ID</h3>
+    <p>Added by the Google Mobile Ads SDK for ads. You can reset or delete the ID in Android settings.</p>
+  </section>
+</main>
+
+<main id="en-deletion" data-title="Data Deletion">
+  <div class="title">
+    <h1>Data deletion</h1>
+    <p>The app has no accounts. Most of your data is on your phone, and you can delete it yourself.</p>
+  </div>
+  <section class="card">
+    <h2>Data on your phone</h2>
+    <ul>
+      <li><b>One watch:</b> Tap the bin icon of the site on the home screen. The site and its saved picture are deleted; change history is kept.</li>
+      <li><b>Change history:</b> Tap <b>Clear history</b> on the history screen.</li>
+      <li><b>Install ID:</b> Turn off <b>Anonymous usage statistics</b> in Settings &gt; About.</li>
+      <li><b>Everything:</b> Uninstall the app. All its data on the phone is deleted, including website cookies and cache. Android backup is turned off, so it cannot be recovered.</li>
+    </ul>
+    <p>Your purchase stays with your Google account and is restored if you reinstall the app.</p>
+  </section>
+  <section class="card">
+    <h2>Records on our server</h2>
+    <ul>
+      <li><b>Statistics records</b> are deleted automatically after 24 months.</li>
+      <li><b>Verification records</b> are deleted automatically 90 days after the last check.</li>
+    </ul>
+    <p>To have them deleted sooner, write to <a href="mailto:fluidgalaxylabs@gmail.com?subject=Data%20deletion%20request">fluidgalaxylabs@gmail.com</a>. If you made a purchase, include your Google Play order number so that we can find the record. Other records do not contain your name or email address, so we may be unable to tell which one is yours.</p>
+  </section>
+  <section class="card">
+    <h2>Data held by other companies</h2>
+    <p>You can delete your advertising ID in Android settings. Google manages purchase records in Google Play, and the sites you monitor manage the data they hold; uninstalling the app does not delete these.</p>
+  </section>
+</main>
+</div>
+
+<footer class="wrap">© 2026 Fluid Galaxy Labs · Fluid Watch Website Monitor</footer>
+
+<script>
+// Tabs: shows the page named in the address (#tr-kvkk ...). Without JavaScript everything stays visible.
+(function () {
+  var pages = [].slice.call(document.querySelectorAll('main'));
+  function langOf(page) { return page.parentNode.getAttribute('data-lang'); }
+  function show() {
+    var id = location.hash.slice(1);
+    var page = pages.filter(function (p) { return p.id === id; })[0];
+    if (!page) {
+      var lang = id === 'english' || !/^tr\b/i.test(navigator.language || '') ? 'en' : 'tr';
+      page = pages.filter(function (p) { return langOf(p) === lang; })[0];
+    }
+    var current = langOf(page), index = pages.filter(function (p) { return langOf(p) === current; }).indexOf(page);
+    pages.forEach(function (p) { p.hidden = p !== page; });
+    document.querySelectorAll('[data-lang]').forEach(function (d) { d.hidden = d.getAttribute('data-lang') !== current; });
+    document.querySelectorAll('.tabs a').forEach(function (a) { mark(a, a.getAttribute('href') === '#' + page.id); });
+    // The language switch keeps the open tab.
+    document.querySelectorAll('.langs a').forEach(function (a) {
+      var to = a.getAttribute('data-to');
+      a.href = '#' + pages.filter(function (p) { return langOf(p) === to; })[index].id;
+      mark(a, to === current);
+    });
+    document.documentElement.lang = current;
+    document.title = 'Fluid Watch · ' + page.getAttribute('data-title');
+    window.scrollTo(0, 0);
+  }
+  function mark(a, on) { if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
+  window.addEventListener('hashchange', show);
+  show();
+})();
+</script>
+</body>
+</html>
